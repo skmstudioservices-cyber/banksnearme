@@ -1,0 +1,69 @@
+{
+  "origin": "https://banksnearme.pages.dev",
+  "siteName": "Banks Near Me",
+  "slug": "bank-branch-and-digital-banking-guide",
+  "categoryLabel": "bank branch",
+  "kicker": "Banking services and branch visits",
+  "title": "Finding a Bank Branch Near You: Services, Documents, Digital Banking and Safety",
+  "description": "Prepare for a bank branch visit with checks for account services, KYC, cash facilities, appointment needs, digital banking and fraud prevention.",
+  "intro": "A bank branch listing does not confirm that every counter service is available at that location. Check your bank's official branch locator and service information before travelling, and never share an OTP, PIN or password with anyone claiming to help.",
+  "guideCardTitle": "Bank branch guide: services, documents and safety",
+  "guideCardDescription": "Find the right branch service and protect your account information while travelling or banking online.",
+  "sections": [
+    {
+      "heading": "Identify the service and the right branch",
+      "body": "Account opening, KYC updates, cash deposits, loans, lockers, foreign exchange and customer grievances may be handled by different branches or through online channels. Check the official bank website for the branch's services, working hours and appointment process. The closest ATM or branch is not necessarily the right place for a specialist service.",
+      "points": [
+        "Confirm the branch offers the service you need.",
+        "Check current hours and whether an appointment is required.",
+        "Use the bank's official branch locator and contact details.",
+        "Carry the application or service reference if you already started online."
+      ]
+    },
+    {
+      "heading": "Prepare documents and keep records",
+      "body": "KYC and account-service requirements depend on the bank, product and customer status. Use the official checklist, carry the requested documents and keep acknowledgement receipts. Do not send identity documents to unverified phone numbers or social media accounts, and use the bank's secure channel for any personal data.",
+      "points": [
+        "Check the current official document list before visiting.",
+        "Keep copies of forms, receipts and application references.",
+        "Ask for the service request or complaint number.",
+        "Do not disclose PINs, passwords or OTPs to staff or callers."
+      ]
+    },
+    {
+      "heading": "Use digital banking and report suspicious activity",
+      "body": "Use the bank's official app or website and confirm the domain before logging in. Never install a screen-sharing or remote-access app at the request of an unknown caller. If you notice an unauthorised transaction, contact your bank immediately through its official reporting channel and preserve the transaction reference.",
+      "points": [
+        "Enable transaction alerts and use strong account authentication.",
+        "Never share card PINs, CVV, passwords or OTPs.",
+        "Use the official bank channel to block a lost card or report fraud.",
+        "Keep screenshots and complaint references for follow-up."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I complete KYC at any bank branch?",
+      "a": "It depends on your bank, account type and current KYC process. Check the official bank instructions and confirm whether the selected branch can handle your request."
+    },
+    {
+      "q": "How do I find a bank branch with a specific service?",
+      "a": "Use the bank's official branch locator or contact centre and ask about the exact service, hours and appointment requirements."
+    },
+    {
+      "q": "What should I do if I receive a suspicious banking call?",
+      "a": "Do not share PINs, passwords, OTPs or remote-access permissions. Contact your bank using its official app, website or published phone number."
+    },
+    {
+      "q": "Where can I learn about banking complaint escalation in India?",
+      "a": "Use your bank's official grievance process first and then check the RBI's official consumer complaint information for eligible unresolved issues."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/",
+      "note": "Official banking rules, consumer information and grievance resources."
+    }
+  ]
+}
