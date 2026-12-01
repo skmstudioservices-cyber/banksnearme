@@ -65,5 +65,66 @@
       "url": "https://www.rbi.org.in/",
       "note": "Official banking rules, consumer information and grievance resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "bank-branch-services-and-visit-preparation",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "bank branch",
+      "title": "Choosing a Bank Branch: Services, Documents and Visit Preparation",
+      "description": "Understand how to choose a bank branch, check the service you need, prepare documents and protect your account during an in-person visit.",
+      "intro": "A nearby bank branch is not automatically the right branch for every service. Before travelling, confirm that the branch handles your request, check its official contact details and prepare the documents the bank asks for. Branch hours and service availability can vary.",
+      "sections": [
+        {
+          "heading": "Match the branch to the service you need",
+          "body": "Some banking requests can be completed through an app, internet banking or a customer-care channel, while others may require a branch visit or a home branch. Check the bank's official branch locator and service information before setting out. A map listing may identify a building but not the services currently offered there.",
+          "points": [
+            "Confirm the branch name, address and official contact details.",
+            "Ask whether your request can be handled at any branch or only your home branch.",
+            "Check whether an appointment or original documents are required."
+          ]
+        },
+        {
+          "heading": "Prepare documents and account information",
+          "body": "The documents needed depend on the request and the bank's current policy. Review the bank's official checklist for KYC updates, account changes, statements, cards or other services. Carry only the documents required, protect account details and never share an OTP, PIN or password with anyone claiming to assist you.",
+          "points": [
+            "Use the bank's official website or app for the current document checklist.",
+            "Carry originals only when the bank explicitly requires verification.",
+            "Never disclose your OTP, PIN, password or full card credentials."
+          ]
+        },
+        {
+          "heading": "Use safe channels and keep a record",
+          "body": "Use the bank's published helpdesk and grievance process if a service is unavailable or a transaction is disputed. Keep acknowledgements, reference numbers and receipts. Do not hand cash, cards or credentials to an unknown intermediary. For suspicious messages or calls, contact the bank using a number from its official website or card.",
+          "points": [
+            "Keep a service request or complaint reference number.",
+            "Use official bank contact details, not numbers in unsolicited messages.",
+            "Report suspected fraud promptly through the bank's official channel."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I complete every banking service at the nearest branch?",
+          "a": "No. Some requests can be handled at any branch, while others may require your home branch or an approved digital channel. Confirm with the bank before visiting."
+        },
+        {
+          "q": "What documents should I take to a bank branch?",
+          "a": "It depends on the service and bank policy. Check the official document checklist for your request instead of relying on a generic list."
+        },
+        {
+          "q": "Should I share an OTP with bank staff?",
+          "a": "No. Do not share OTPs, PINs, passwords or card security codes with anyone. Use only official bank channels."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Reserve Bank of India",
+          "url": "https://www.rbi.org.in/",
+          "note": "Official banking regulation and consumer protection information."
+        }
+      ]
+    }
   ]
 }
